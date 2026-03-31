@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Orbitron', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+/* Floating glowing circles */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0,255,255,0.2);
+  animation: float 6s infinite ease-in-out;
+}
+
+.circle:nth-child(1) { width: 200px; height: 200px; top: 10%; left: 10%; }
+.circle:nth-child(2) { width: 150px; height: 150px; bottom: 10%; right: 10%; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+}
+
+/* Container */
+.container {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 0 30px rgba(0,255,255,0.3);
+  position: relative;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 36px;
+  text-shadow: 0 0 10px cyan;
+}
+
+/* Form */
+form {
+  display: grid;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,255,255,0.4);
+  background: transparent;
+  color: white;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  box-shadow: 0 0 15px cyan;
+}
+
+/* Button */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, cyan, magenta);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px cyan;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="container">
+  <header>
+    <h1>CONTACT</h1>
+    <p>Connect with the future</p>
+  </header>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Transmission</button>
+  </form>
+</div>
+
+</body>
+</html>

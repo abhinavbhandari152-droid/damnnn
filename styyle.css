@@ -1,0 +1,14 @@
+nav {
+    background-color: chartreuse;
+
+    padding:  10px;
+    display: flex;
+    justify-content: space-around;
+}
+    
+
+
+a {
+    color: brown;
+    text-decoration: none;
+}
