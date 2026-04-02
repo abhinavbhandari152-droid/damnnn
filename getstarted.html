@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+
+    .container {
+      backdrop-filter: blur(20px);
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 40px;
+      width: 90%;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: 0 0 40px rgba(0,255,255,0.2);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #00f2ff, #8a2be2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      opacity: 0.8;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin: 10px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .primary {
+      background: linear-gradient(90deg, #00f2ff, #8a2be2);
+      box-shadow: 0 0 15px rgba(0,255,255,0.6);
+    }
+
+    .secondary {
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(0,255,255,0.9);
+    }
+
+    .steps {
+      margin-top: 30px;
+      text-align: left;
+    }
+
+    .step {
+      margin: 15px 0;
+      padding: 10px;
+      border-left: 3px solid #00f2ff;
+      background: rgba(255,255,255,0.05);
+      border-radius: 8px;
+    }
+
+    .step span {
+      color: #00f2ff;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Get Started</h1>
+    <p>Welcome to the future. Let’s launch your journey in just a few steps.</p>
+
+    <a href="#" class="btn primary">Create Account</a>
+    <a href="#" class="btn secondary">Learn More</a>
+
+    <div class="steps">
+      <div class="step"><span>01.</span> Sign up and create your profile</div>
+      <div class="step"><span>02.</span> Customize your experience</div>
+      <div class="step"><span>03.</span> Launch and explore features</div>
+    </div>
+  </div>
+
+</body>
+</html>
